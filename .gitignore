@@ -1,0 +1,27 @@
+# Data files (too large for git)
+data/*.csv
+
+# Outputs
+outputs/*.csv
+outputs/*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CatBoost
+catboost_info/
+
+# Logs
+*.log
